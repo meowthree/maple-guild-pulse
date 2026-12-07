@@ -2427,6 +2427,228 @@
         "YewonK": 16875050496.3635
       },
       "errors": []
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T12:20:46.160Z",
+      "source": "mapleidle.gg",
+      "members": {
+        "toeknee1": {
+          "level": 123,
+          "job": "Marksman",
+          "cp": 1194028489206296300
+        },
+        "Somteol": {
+          "level": 122,
+          "job": "Paladin",
+          "cp": 423458773792561300
+        },
+        "Puddiing": {
+          "level": 122,
+          "job": "Marksman",
+          "cp": 359572507161970900
+        },
+        "Jonnn": {
+          "level": 122,
+          "job": "Corsair",
+          "cp": 348180846666593000
+        },
+        "eclairr": {
+          "level": 118,
+          "job": "Bishop",
+          "cp": 107706637509173440
+        },
+        "Tiggs": {
+          "level": 118,
+          "job": "Dawn Warrior",
+          "cp": 61355452353940000
+        },
+        "Nyxe": {
+          "level": 119,
+          "job": "Night Walker",
+          "cp": 54897906417733090
+        },
+        "Bestmaximus": {
+          "level": 117,
+          "job": "Marksman",
+          "cp": 54060323382205680
+        },
+        "KiltZ": {
+          "level": 117,
+          "job": "Buccaneer",
+          "cp": 49868251073561510
+        },
+        "tiggy": {
+          "level": 116,
+          "job": "Bishop",
+          "cp": 43952483336939080
+        },
+        "KWWC": {
+          "level": 118,
+          "job": "Buccaneer",
+          "cp": 43193025526580696
+        },
+        "JackT": {
+          "level": 117,
+          "job": "Night Lord",
+          "cp": 29699939570054620
+        },
+        "ReBaLL": {
+          "level": 118,
+          "job": "Marksman",
+          "cp": 24078926443641964
+        },
+        "chrss": {
+          "level": 116,
+          "job": "Bishop",
+          "cp": 21500978732325510
+        },
+        "ShootKia": {
+          "level": 116,
+          "job": "Marksman",
+          "cp": 13204999678164938
+        },
+        "absidy": {
+          "level": 116,
+          "job": "Dawn Warrior",
+          "cp": 10034699205431270
+        },
+        "kohigori": {
+          "level": 114,
+          "job": "Marksman",
+          "cp": 8946987354689190
+        },
+        "Saipan": {
+          "level": 114,
+          "job": "Buccaneer",
+          "cp": 6940223828083069
+        },
+        "o夏雨o": {
+          "level": 113,
+          "job": "Marksman",
+          "cp": 5356532992101481
+        },
+        "AstralSin": {
+          "level": 113,
+          "job": "Bishop",
+          "cp": 3468572115975988.5
+        },
+        "KylerX": {
+          "level": 112,
+          "job": "Dark Knight",
+          "cp": 2153340637433035.2
+        },
+        "Kengsudsud": {
+          "level": 112,
+          "job": "Paladin",
+          "cp": 1752314880936049.2
+        },
+        "Asterix": {
+          "level": 111,
+          "job": "Buccaneer",
+          "cp": 1462675868235203.2
+        },
+        "xILuvx": {
+          "level": 110,
+          "job": "Hero",
+          "cp": 925743525360400.4
+        },
+        "Saitamaa": {
+          "level": 110,
+          "job": "Buccaneer",
+          "cp": 851927157155414.9
+        },
+        "BluePengwin": {
+          "level": 111,
+          "job": "Bowmaster",
+          "cp": 508692676842598
+        },
+        "Bingodingo": {
+          "level": 109,
+          "job": "Bowmaster",
+          "cp": 485066193737650.25
+        },
+        "H3RO": {
+          "level": 108,
+          "job": "Hero",
+          "cp": 326985055788240.56
+        },
+        "B0baT3a": {
+          "level": 108,
+          "job": "Shadower",
+          "cp": 316971488465773.2
+        },
+        "YewonK": {
+          "level": 107,
+          "job": "Buccaneer",
+          "cp": 282137355710206.2
+        }
+      },
+      "conquest": {
+        "toeknee1": 10138746889925,
+        "Somteol": 3806808395585.5,
+        "Puddiing": 3739778264785.05,
+        "Jonnn": 4274773739818.72,
+        "eclairr": 1426883310701.48,
+        "Tiggs": 1092055013910.13,
+        "Nyxe": 1651541534219.26,
+        "Bestmaximus": 1087134428215.9,
+        "KiltZ": 682960295032.767,
+        "tiggy": 721658691464.585,
+        "KWWC": 1093398240347.14,
+        "JackT": 1118843052579.78,
+        "ReBaLL": 690971594057.015,
+        "chrss": 588984099505.668,
+        "ShootKia": 680379916676.862,
+        "absidy": 308480949093.915,
+        "kohigori": 479464023332.66,
+        "Saipan": 150831640031.598,
+        "o夏雨o": 228303269743.612,
+        "AstralSin": 174728986655.16,
+        "KylerX": 120048851208.266,
+        "Kengsudsud": 149393767256.526,
+        "Asterix": 144952864097.989,
+        "xILuvx": 58773387072.6274,
+        "Saitamaa": 105256234350.766,
+        "BluePengwin": 92479456479.5244,
+        "Bingodingo": 64395779988.8274,
+        "H3RO": 54697756500.0171,
+        "B0baT3a": 96924796398.2944,
+        "YewonK": 44853795299.5275
+      },
+      "guildWar": {
+        "toeknee1": 2544878816486.07,
+        "Somteol": 1783550627539.07,
+        "Puddiing": 1474617546067.12,
+        "Jonnn": 1625093415746.32,
+        "eclairr": 496596862093.476,
+        "Tiggs": 593829929870.146,
+        "Nyxe": 644057759493.162,
+        "Bestmaximus": 474018347912.803,
+        "KiltZ": 257903471966.647,
+        "tiggy": 394876507644.465,
+        "KWWC": 523555280477.058,
+        "JackT": 296013826852.8,
+        "ReBaLL": 388043973816.671,
+        "chrss": 200120880899.275,
+        "ShootKia": 257972323058.794,
+        "absidy": 168092923946.206,
+        "kohigori": 177315365876.051,
+        "Saipan": 121683036916.265,
+        "o夏雨o": 142777298933.668,
+        "AstralSin": 55126853711.3642,
+        "KylerX": 63119666933.6817,
+        "Kengsudsud": 90725334282.1413,
+        "Asterix": 48685561726.0475,
+        "xILuvx": 39600299259.5746,
+        "Saitamaa": 32368136914.6322,
+        "BluePengwin": 31222897713.4259,
+        "Bingodingo": 30111121643.8662,
+        "H3RO": 20710515144.3799,
+        "B0baT3a": 26851627909.9177,
+        "YewonK": 24057212990.1822
+      },
+      "errors": []
     }
   ]
 }
